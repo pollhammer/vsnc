@@ -4,7 +4,7 @@
    
 # Very Simple Network Chat <br> v2.2 - PM Edition
 **Minimalist CMD chat for Windows networks** <br>
-by Manuel Pollhammer (2026)
+<a href="https://pollhammer.org" style="color: white;">by Manuel Pollhammer 2026</a>
 </div>
 
 
